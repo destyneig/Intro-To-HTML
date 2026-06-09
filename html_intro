@@ -1,0 +1,35 @@
+<!--This tag tells the browser to use latest version of html-->
+<!DOCTYPE html>
+    <head>
+        <!--This shows up in the browser tab-->
+        <title>My First Page</title>
+    </head>
+    <body>
+        Hello world!
+        <!--Recommended for any generic text-->
+        <p>Hello world!</p>
+        <!--Header tags: h1 to h6 - used to display different levels of heading-->
+        <h1>Hello World!</h1>
+        <h2>Hello World!</h2>
+        <h3>Hello World!</h3>
+        <h4>Hello World!</h4>
+        <h5>Hello World!</h5>
+        <h6>Hello World!</h6>
+        <!--br: line break, self closing tag-->
+        <p>HTML, CSS, JS are the foundational techologies for <br/> web development</p>
+        <p>HTML CSS</p>
+        <!--character entities-->
+        <p>HTML&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;CSS</p>
+        <p>I &nbsp;&#60;like&#62;&nbsp;html</p>
+
+        <p><b>HTML</b> is <i> very </i> important</p>
+        <!--Semantic tags for better accessibility-->
+        <p><strong>HTML</strong> is <em>very</em> important</p>
+
+        <!--Attributes- used to provide extra information about an element-->
+        <p title ="Hyper Text Markup Language">HTML is a markup language</p>
+        <p><abbr title="Hyper Text Markup Language">HTML</abbr> is a markup language</p>
+    
+    </body>
+
+</html>
